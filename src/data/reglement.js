@@ -11,44 +11,44 @@ export const sections = [
         t: "ol",
         items: [
           [
-            "N'encouragez pas le harcèlement, ne l'organisez pas, et n'y prenez pas part. Nous ne tolérons aucun type de harcèlement, notamment le harcèlement sexuel, ni le contournement de bannissement ou de blocage, ni le fait de rejoindre des serveurs de façon coordonnée dans le but de harceler leurs membres, un comportement parfois appelé « raid de serveur ». (Vous pouvez consulter notre Explication de la politique concernant le harcèlement, l'intimidation et les menaces pour en savoir plus.)",
+            "N'encouragez pas le harcèlement, ne l'organisez pas, et n'y prenez pas part. Nous ne tolérons aucun type de harcèlement, notamment le harcèlement sexuel, ni le contournement de bannissement ou de blocage, ni le fait de rejoindre des serveurs de façon coordonnée dans le but de harceler leurs membres, un comportement parfois appelé « raid de serveur ».",
           ],
           [
-            "Ne menacez pas de vous en prendre à un autre individu ou à un groupe de personnes. Cela inclut les menaces directes, indirectes ou suggérées. (Vous pouvez consulter notre Explication de la politique concernant le harcèlement, l'intimidation est les menaces pour en savoir plus.)",
+            "Ne menacez pas de vous en prendre à un autre individu ou à un groupe de personnes. Cela inclut les menaces directes, indirectes ou suggérées.",
           ],
           [
-            "Ne partagez pas ou ne menacez pas de partager les informations personnelles identifiables (PII) d'un autre utilisateur ou d'une autre utilisatrice sans son accord. Cela inclut le fait d'offrir des services qui facilitent le doxxing, comme le fait d'acheter ou de vendre des données personnelles, ou d'en faire la collecte pour d'autres. (Vous pouvez consulter notre Explication de la politique concernant la récupération et le partage d'informations personnelles (doxxing) pour en savoir plus.)",
+            "Ne partagez pas ou ne menacez pas de partager les informations personnelles identifiables (PII) d'un autre utilisateur ou d'une autre utilisatrice sans son accord. Cela inclut le fait d'offrir des services qui facilitent le doxxing, comme le fait d'acheter ou de vendre des données personnelles, ou d'en faire la collecte pour d'autres. ",
           ],
           [
             "Ne tenez pas des propos haineux et ne prenez pas part à d'autres types de comportements haineux. Cela inclut l'utilisation de symboles ou d'images de haine et la négation des massacres humains de masse de l'histoire.",
-            "Nous considérons comme discours de haine toute forme d'expression qui constitue une attaque envers d'autres personnes, ou qui encourage la haine ou la violence à leur encontre sur la base de leurs caractéristiques protégées. (Vous pouvez consulter notre Explication de la politique concernant le comportement haineux pour en savoir plus.)",
+            "Nous considérons comme discours de haine toute forme d'expression qui constitue une attaque envers d'autres personnes, ou qui encourage la haine ou la violence à leur encontre sur la base de leurs caractéristiques protégées.",
           ],
           [
-            "N'organisez pas, n'encouragez pas et ne soutenez pas l'extrémisme violent. Cela inclut également la coordination, la glorification ou la promotion d'événements violents ou des auteurs d'actes violents, ainsi que la promotion de théories du complot qui pourraient encourager ou inciter à la violence contre d'autres personnes. (Vous pouvez consulter notre Explication de la politique sur l'extrémisme violent et notre Explication de la politique concernant le contenu violent et explicite pour en savoir plus.)",
+            "N'organisez pas, n'encouragez pas et ne soutenez pas l'extrémisme violent. Cela inclut également la coordination, la glorification ou la promotion d'événements violents ou des auteurs d'actes violents, ainsi que la promotion de théories du complot qui pourraient encourager ou inciter à la violence contre d'autres personnes.",
           ],
           [
             "Ne créez pas, ne publiez pas, ne sollicitez pas, ne partagez pas et ne tentez pas de distribuer du contenu sur Luminia qui représente, encourage ou tente de normaliser les abus sexuels sur les enfants. Cela inclut les images, manipulées ou non, ou contenus synthétiques (générés par intelligence artificielle) mettant en scène des enfants réels, fictifs et/ou anthropomorphisés.",
             "Cela s'applique aussi pour l'animation, le dessin, le texte et les commandes techniques ou « prompts » pour créer du contenu représentant des abus sexuels sur des enfants ou les sexualisant.",
-            "Nous signalons le matériel relatif à des abus sexuels sur enfants (CSAM) et le grooming au National Center for Missing and Exploited Children, qui est susceptible de travailler en coopération avec les forces de l'ordre locales par la suite. (Vous pouvez consulter notre Explication de la politique de sécurité des adolescents et des enfants pour en savoir plus.)",
+            "Nous signalons le matériel relatif à des abus sexuels sur enfants (CSAM) et le grooming au National Center for Missing and Exploited Children, qui est susceptible de travailler en coopération avec les forces de l'ordre locales par la suite.",
           ],
           [
             "Si vous avez moins de 18 ans, vous ne pouvez pas vous livrer à un comportement sexuel ou tout autre comportement utilisant Luminia qui met votre sécurité en ligne ou physique en danger. Cela s'applique aux interactions sexuelles consenties entre vous et d'autres adolescents d'un âge proche, ainsi qu'à tout encouragement ou coordination d'un comportement qui pourrait être dangereux pour vous ou d'autres personnes, tel que le vigilantisme.",
-            "Nous souhaitons permettre aux adolescents de s'exprimer avec authenticité sur Luminia, mais compte tenu des risques associés aux rencontres en ligne, nous supprimerons les espaces qui encouragent ou facilitent les rencontres amoureuses entre adolescents. (Vous pouvez consulter notre Explication de la politique de sécurité des adolescents et des enfants et notre fonction Assistance sécurité pour adolescents pour en savoir plus.)",
+            "Nous souhaitons permettre aux adolescents de s'exprimer avec authenticité sur Luminia, mais compte tenu des risques associés aux rencontres en ligne, nous supprimerons les espaces qui encouragent ou facilitent les rencontres amoureuses entre adolescents.",
           ],
           [
             "Ne vous livrez pas à un comportement sexuel avec quiconque âgé de moins de 18 ans. Cela inclut le fait de solliciter du contenu sexuel, de le partager ou d'en faire l'échange.",
-            "Nous signalons le matériel relatif à des abus sexuels sur enfants (CSAM) et le grooming au National Center for Missing and Exploited Children, qui est susceptible de travailler en coopération avec les forces de l'ordre locales par la suite. (Vous pouvez consulter notre Explication de la politique de sécurité des adolescents et des enfants pour en savoir plus.)",
+            "Nous signalons le matériel relatif à des abus sexuels sur enfants (CSAM) et le grooming au National Center for Missing and Exploited Children, qui est susceptible de travailler en coopération avec les forces de l'ordre locales par la suite.",
           ],
           [
             "Ne mettez pas de contenu sexuellement explicite à la disposition de personnes âgées de moins de 18 ans. Les utilisateurs de Luminia doivent être âgés de 18 ans ou plus pour voir, accéder ou participer à des contenus pour adultes sur Luminia.",
             "Les propriétaires de serveurs doivent indiquer la mention de restriction d'âge à tous les salons qui contiennent des contenus sexuellement explicites mettant en scène des adultes ou des contenus impliquant des adultes qui sont partagés uniquement à des fins de gratification sexuelle.",
-            "Les utilisateurs ne doivent pas publier de contenu sexuellement explicite dans un espace qui ne peut pas être soumis à une limite d'âge. Cela inclut notamment les avatars, les statuts ou bios personnalisés, les bannières ou icônes de serveur, les images de fond d'invitations, les émojis et les autocollants. (Vous pouvez consulter notre Explication de la politique concernant le contenu sexuel pour en savoir plus.)",
+            "Les utilisateurs ne doivent pas publier de contenu sexuellement explicite dans un espace qui ne peut pas être soumis à une limite d'âge. Cela inclut notamment les avatars, les statuts ou bios personnalisés, les bannières ou icônes de serveur, les images de fond d'invitations, les émojis et les autocollants.",
           ],
           [
-            "Ne partagez pas, ne distribuez pas et ne créez pas de contenu sexuellement explicite ou suggestif mettant en scène d'autres personnes âgées de plus de 18 ans sans leur consentement exprès. Cela inclut la distribution de contenus intimes créés avec ou sans le consentement de ladite personne. (Vous pouvez consulter notre Explication de la politique concernant le contenu intime entre adultes non consentants pour en savoir plus.)",
+            "Ne partagez pas, ne distribuez pas et ne créez pas de contenu sexuellement explicite ou suggestif mettant en scène d'autres personnes âgées de plus de 18 ans sans leur consentement exprès. Cela inclut la distribution de contenus intimes créés avec ou sans le consentement de ladite personne.",
           ],
           [
-            "Ne partagez pas de contenu qui glorifie, encourage ou normalise le suicide ou d'autres actes d'automutilation. Cela inclut les contenus qui encouragent les autres à se scarifier, se brûler ou s'affamer, ainsi que les contenus qui normalisent les troubles alimentaires, tels que l'anorexie et la boulimie. Les actes ou menaces d'automutilation utilisés comme une forme de manipulation émotionnelle ou de coercition sont également interdits. (Vous pouvez consulter notre Explication de la politique concernant le suicide et l'automutilation pour en savoir plus.)",
+            "Ne partagez pas de contenu qui glorifie, encourage ou normalise le suicide ou d'autres actes d'automutilation. Cela inclut les contenus qui encouragent les autres à se scarifier, se brûler ou s'affamer, ainsi que les contenus qui normalisent les troubles alimentaires, tels que l'anorexie et la boulimie. Les actes ou menaces d'automutilation utilisés comme une forme de manipulation émotionnelle ou de coercition sont également interdits.",
           ],
           [
             "Ne mettez pas en ligne et ne partagez pas d'images représentant la violence, le gore ou la cruauté envers les animaux, en particulier dans l'intention de harceler ou de choquer autrui. (Vous pouvez consulter notre Explication de la politique concernant le contenu violent et explicite plus d'informations.)",
