@@ -1,0 +1,56 @@
+@import url('https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&family=Nunito:wght@400;600;700;800&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  margin: 0;
+  font-family: 'Nunito', sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  background-color: #FFF5F8;
+  color: #4A3241;
+}
+
+.font-heading {
+  font-family: 'Fredoka', sans-serif;
+}
+.font-body {
+  font-family: 'Nunito', sans-serif;
+}
+
+::selection {
+  background: #FFC2D4;
+  color: #4A3241;
+}
+
+::-webkit-scrollbar {
+  width: 12px;
+}
+::-webkit-scrollbar-track {
+  background: #FFF0F6;
+}
+::-webkit-scrollbar-thumb {
+  background: #FFC2D4;
+  border-radius: 999px;
+  border: 3px solid #FFF0F6;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #FF9EBB;
+}
+
+@keyframes float {
+  0%, 100% { transform: translateY(0px) rotate(0deg); }
+  50% { transform: translateY(-18px) rotate(8deg); }
+}
+@keyframes float-slow {
+  0%, 100% { transform: translateY(0px) rotate(0deg); }
+  50% { transform: translateY(-26px) rotate(-6deg); }
+}
+.animate-float {
+  animation: float 6s ease-in-out infinite;
+}
+.animate-float-slow {
+  animation: float-slow 9s ease-in-out infinite;
+}
